@@ -1,18 +1,18 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0000,100:000000&height=220&section=header&text=CK-ERROR&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0000,100:000000&height=320&section=header&text=CK-ERROR&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
 </p>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=30&duration=3000&pause=800&color=FF0000&center=true&vCenter=true&width=600&lines=CK-ERROR;Hacker+%7C+Developer;Code+Security+AI" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=42&duration=2800&pause=900&color=FF0000&center=true&vCenter=true&width=900&lines=CK-ERROR;HACKER+%7C+DEVELOPER;CODE+%7C+SECURITY+%7C+AI;BUILD+IN+SILENCE" />
 </h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=najmakhtun337-cloud&label=Profile%20Views&color=red&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=najmakhtun337-cloud&label=PROFILE%20VIEWS&color=red&style=flat-square" />
 </p>
 
 <p align="center">
   <a href="https://github.com/najmakhtun337-cloud">
-    <img src="https://img.shields.io/badge/GitHub-CK--ERROR-black?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-CK--ERROR-black?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://t.me/">
     <img src="https://img.shields.io/badge/Telegram-CK--ERROR-blue?style=for-the-badge&logo=telegram" />
@@ -21,26 +21,26 @@
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png">
 
-## 👨‍💻 About Me
+# 👨‍💻 ABOUT CK-ERROR
 
 ```ts
-interface Developer {
-  name: string;
-  location: string;
+interface HackerDeveloper {
+  alias: string;
+  base: string;
   role: string;
-  focus: string[];
-  vision: string;
+  specialization: string[];
+  mindset: string;
 }
 
-const me: Developer = {
-  name: "CK-ERROR",
-  location: "India",
+const CK_ERROR: HackerDeveloper = {
+  alias: "CK-ERROR",
+  base: "India",
   role: "Independent Developer & Security Learner",
-  focus: [
-    "Backend Development",
-    "WhatsApp / Telegram Bots",
+  specialization: [
+    "Backend Systems",
+    "WhatsApp & Telegram Bots",
     "Cyber Security",
-    "AI Tools"
+    "AI Automation"
   ],
-  vision: "Errors are my teachers, code is my weapon"
+  mindset: "Errors are lessons. Code is power."
 };
