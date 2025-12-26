@@ -44,3 +44,25 @@ const CK_ERROR: HackerDeveloper = {
   ],
   mindset: "Errors are lessons. Code is power."
 };
+## </> Tech Arsenal
+
+---
+
+### 💻 Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,go,cs,python,dart" />
+</p>
+
+---
+
+### 🛠 Frameworks & Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,unity,nextjs,nestjs,postgres,express" />
+</p>
+
+---
+
+### 🔧 Additional Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=supabase,vercel,render,openai,postman,github,linux" />
+</p>
